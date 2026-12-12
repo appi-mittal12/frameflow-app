@@ -179,7 +179,7 @@ function seedState() {
   const t = TODAY, d = n => dadd(t, n), at = n => new Date(Date.now() + n * 36e5).toISOString();
   const S0 = {
     v: 5, role: null, user: null, partnerId: 'p1', products: buildProducts(), city: 'Bengaluru', bookings: [], notes: [],
-    cart: { items: [], start: dadd(t, 1), end: dadd(t, 3), fulfil: 'pickup', ret: 'dropoff' },
+    cart: { items: [], start: dadd(t, 1), end: dadd(t, 3), fulfil: 'pickup', ret: 'dropoff', pickupTime: '10:00 AM' },
     search: { start: '', end: '' }, filters: { q: '', cat: 'all', max: 2000, avail: false, delivery: false, partner: 'all', sort: 'rec' }, nextId: 1070,
     history: [['Jul', 31200], ['Aug', 36800], ['Sep', 42100], ['Oct', 39500], ['Nov', 47300]],
     renters: {
